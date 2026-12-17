@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Krishna Soni 👋
 
-<!--
-**Krishna-Soni18/Krishna-Soni18** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BCA Graduate | 🐍 Python & SQL Learner
 
-Here are some ideas to get you started:
+I'm interested in Python development and data-related technologies. I enjoy learning by building practical projects and improving my programming skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Skills & Technologies
+- Python
+- SQL
+- Excel
+- Tkinter
+- Pandas
+- SQLite
+- Git & GitHub
+
+### 🚀 Projects
+- [Expense Tracker](https://github.com/Krishna-Soni18/Expense-Tracker) – Python desktop application using Tkinter.
+- [Python Practice](https://github.com/Krishna-Soni18/python-practice) – Python programs, GUI applications, patterns and data projects.
+
+### 📚 Currently Learning
+- Python Programming
+- SQL & Database Management
+- Data Engineering Fundamentals
+
+### 🎯 Goal
+To strengthen my programming skills by building practical projects and gaining real-world experience.
+
+### 📫 Connect with Me
+- GitHub: [Krishna-Soni18](https://github.com/Krishna-Soni18)
